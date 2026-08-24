@@ -1,0 +1,56 @@
+#Button and Pressable
+import {
+  StyleSheet,
+  Text,
+  View,
+  Button,
+  TextInput,
+  Pressable,
+} from 'react-native';
+
+export default function App() {
+  return (
+    <View>
+      <Text> Insira seu nome: </Text>
+      <TextInput
+        placeholder="seu nome"
+        style={{
+          margin: 10,
+          borderWidth: 1,
+        }}
+      />
+      <Button
+        title="Enviar!"
+        color="red"
+        disabled={true}
+        onPress={() => {
+          alert('Dados enviados!');
+        }}
+      />
+      <Text> Insira seu email: </Text>
+      <TextInput
+        placeholder="seu nome"
+        style={{
+          margin: 10,
+          borderWidth: 1,
+        }}
+      />
+      <Pressable
+        osPress={() => {
+          alert('Pressaable!');
+        }}
+        style={{
+          backgroundColor: 'red',
+        }}>
+        <Image
+          source={{ uri: '' }}
+          style={{
+            width: 120,
+            height: 120,
+          }}
+        />
+        <Text>Botão com Pressable</Text>
+      </Pressable>
+    </View>
+  );
+}
